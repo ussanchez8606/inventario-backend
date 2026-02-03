@@ -1,0 +1,57 @@
+[2025-05-27T00:52:04.024Z] ERROR: Fallo en el login para email ussanchez8606@gmail.com: Usuario no encontrado
+[2025-05-27T02:11:31.149Z] ERROR: Error al actualizar almacén ID=2 por usuario juan@example.com: El nombre del almacén es obligatorio y debe ser un texto
+[2025-05-27T02:15:55.127Z] ERROR: Error al actualizar almacén ID=2 por usuario juan@example.com: El nombre del almacén es obligatorio y debe ser un texto
+[2025-05-27T02:34:28.709Z] ERROR: Fallo en el login para email juan@example.com: Contraseña incorrecta
+[2025-05-27T02:34:32.038Z] ERROR: Fallo en el login para email juan@example.com: Contraseña incorrecta
+[2025-05-27T21:56:28.853Z] ERROR: Error al crear depósito por Usuario juan@example.com: El ID del Almacén es obligatorio y debe ser un número
+[2025-05-27T21:57:04.162Z] ERROR: Error al crear depósito por Usuario juan@example.com: El ID del Almacén es obligatorio y debe ser un número
+[2025-05-27T23:20:04.964Z] ERROR: Error al eliminar producto ID=1 por usuario juan@example.com: crearAlerta is not defined
+[2025-05-27T23:20:15.220Z] ERROR: Error al eliminar producto ID=1 por usuario juan@example.com: Producto no encontrado
+[2025-05-27T23:21:18.391Z] ERROR: Error al eliminar producto ID=1 por usuario juan@example.com: Producto no encontrado
+[2025-05-28T00:12:49.717Z] ERROR: Error al eliminar producto ID=1 por usuario juan@example.com: Producto no encontrado
+[2025-05-28T00:22:28.407Z] ERROR: Error al eliminar producto ID=1 por usuario juan@example.com: crearAlerta is not defined
+[2025-05-28T00:28:09.094Z] ERROR: Error al eliminar producto ID=2 por usuario juan@example.com: crearAlerta is not defined
+[2025-05-28T00:56:32.904Z] ERROR: Error al eliminar neumático ID=undefined por usuario juan@example.com: Neumático no encontrado
+[2025-06-01T01:49:37.012Z] ERROR: Fallo en el login: Contraseña incorrecta
+[2025-06-01T17:55:52.351Z] ERROR: Fallo en el login: Contraseña incorrecta
+[2025-06-02T01:30:01.107Z] ERROR: Error al crear depósito por Usuario admin@example.com: El ID del Almacén es obligatorio y debe ser un número
+[2025-06-02T02:02:53.304Z] ERROR: Error al crear depósito por Usuario admin@example.com: El ID del Almacén es obligatorio y debe ser un número
+[2025-06-02T04:09:23.724Z] ERROR: Error al actualizar categoría ID=1 por usuario admin@example.com: validarCategoria is not a function
+[2025-06-02T04:14:30.625Z] ERROR: Error al crear categoría por Usuario admin@example.com: validarCategoria is not a function
+[2025-06-02T04:31:26.438Z] ERROR: Error al actualizar categoría ID=1 por usuario admin@example.com: Validation error
+[2025-06-02T04:40:36.733Z] ERROR: Error al actualizar categoría ID=1 por usuario admin@example.com: Validation error
+[2025-06-02T04:45:34.757Z] ERROR: Error al actualizar categoría ID=1 por usuario admin@example.com: Validation error
+[2025-06-02T23:35:07.399Z] ERROR: Error al actualizar aceite ID=undefined por usuario admin@example.com: Aceite no encontrado
+[2025-06-02T23:48:12.038Z] ERROR: Error al actualizar aceite ID=2 por usuario admin@example.com: La viscosidad del aceite es obligatoria y debe ser un texto.
+[2025-06-02T23:52:44.334Z] ERROR: Error al actualizar aceite ID=undefined por usuario admin@example.com: Aceite no encontrado
+[2025-06-03T00:07:01.165Z] ERROR: Error al actualizar aceite ID=undefined por usuario admin@example.com: Aceite no encontrado
+[2025-06-03T00:14:58.195Z] ERROR: Error al actualizar aceite ID=undefined por usuario admin@example.com: Unknown column 'NaN' in 'where clause'
+[2025-06-03T00:26:20.933Z] ERROR: Error al eliminar aceite ID=undefined por usuario admin@example.com: Aceite no encontrado
+[2025-06-03T00:41:27.526Z] ERROR: Error al eliminar aceite ID=undefined por usuario admin@example.com: Aceite no encontrado
+[2025-06-03T00:54:55.955Z] ERROR: Error al eliminar producto ID=undefined por usuario admin@example.com: Producto no encontrado
+[2025-06-03T01:03:14.814Z] ERROR: Error al eliminar producto ID=undefined por usuario admin@example.com: Producto no encontrado
+[2025-06-03T01:11:02.418Z] ERROR: Error al eliminar producto ID=undefined por usuario admin@example.com: Producto no encontrado
+[2025-06-03T01:14:46.043Z] ERROR: Error al eliminar aceite ID=undefined por usuario admin@example.com: Aceite no encontrado
+[2025-06-03T01:20:38.428Z] ERROR: Error al eliminar producto ID=3 por usuario admin@example.com: crearAlerta is not a function
+[2025-06-03T01:21:06.138Z] ERROR: Error al eliminar producto ID=3 por usuario admin@example.com: Producto no encontrado
+[2025-06-04T01:56:50.321Z] ERROR: Error al crear llanta por Usuario admin@example.com: Los orificios de la llanta son obligatorios y deben ser un número.
+[2025-06-05T02:22:53.638Z] ERROR: Error al crear neumático por Usuario admin@example.com: validarNeumatico is not a function
+[2025-06-05T02:29:50.223Z] ERROR: Error al crear neumático por Usuario admin@example.com: validarNeumatico is not a function
+[2025-06-05T02:43:27.002Z] ERROR: Error al crear neumático por Usuario admin@example.com: El campo id_producto es obligatorio
+[2025-06-05T03:02:24.288Z] ERROR: Error al crear aceite por Usuario admin@example.com: Ya existe un aceite con ese id_producto
+[2025-06-07T15:27:08.146Z] ERROR: Error al crear vehículo por Usuario admin@example.com: validarVehiculo is not a function
+[2025-06-07T15:27:28.244Z] ERROR: Error al crear vehículo por Usuario admin@example.com: validarVehiculo is not a function
+[2025-06-07T15:44:01.308Z] ERROR: Error al crear vehículo por Usuario admin@example.com: validarVehiculo is not a function
+[2025-06-07T15:49:11.166Z] ERROR: Error al crear vehículo por Usuario admin@example.com: validarVehiculo is not a function
+[2025-06-07T16:25:16.745Z] ERROR: Error al crear producto por Usuario admin@example.com: La categoría es obligatoria y debe ser un número.
+[2025-06-07T16:25:33.264Z] ERROR: Error al crear producto por Usuario admin@example.com: La categoría es obligatoria y debe ser un número.
+[2025-06-07T16:27:09.863Z] ERROR: Error al crear producto por Usuario admin@example.com: La categoría es obligatoria y debe ser un número.
+[2025-06-07T16:29:29.599Z] ERROR: Fallo en el login: Contraseña incorrecta
+[2025-06-07T16:30:43.775Z] ERROR: Error al crear vehículo por Usuario admin@example.com: validarVehiculo is not a function
+[2025-06-07T16:34:15.662Z] ERROR: Error al crear vehículo por Usuario admin@example.com: validarVehiculo is not a function
+[2025-06-07T16:39:59.598Z] ERROR: Error al crear vehículo por Usuario admin@example.com: El año del vehículo es obligatorio y debe ser un número.
+[2025-06-07T16:43:06.316Z] ERROR: Error al crear vehículo por Usuario admin@example.com: El año del vehículo es obligatorio y debe ser un número.
+[2025-06-08T17:00:14.492Z] ERROR: Error al crear stock por Usuario admin@example.com: El ID del depósito es obligatorio y debe ser un número.
+[2025-06-08T18:31:31.393Z] ERROR: Error al crear stock por Usuario admin@example.com: El ID del depósito es obligatorio y debe ser un número.
+[2025-06-08T18:56:44.226Z] ERROR: Error al crear stock por Usuario admin@example.com: El ID del depósito es obligatorio y debe ser un número.
+[2025-06-08T19:05:03.220Z] ERROR: Error al crear stock por Usuario admin@example.com: El ID del depósito es obligatorio y debe ser un número.

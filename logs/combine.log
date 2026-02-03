@@ -1,0 +1,361 @@
+[2025-05-26T04:17:28.871Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-26T04:19:27.611Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-26T04:22:22.115Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-26T18:52:16.043Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-26T19:10:48.060Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-26T22:44:38.054Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-26T22:46:24.783Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-26T22:53:31.986Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-26T23:14:31.734Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-26T23:15:23.926Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-26T23:25:16.088Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-26T23:29:57.419Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-26T23:39:33.506Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T00:48:42.465Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T00:50:58.552Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T00:52:04.024Z] ERROR: Fallo en el login para email ussanchez8606@gmail.com: Usuario no encontrado
+[2025-05-27T00:52:22.343Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T01:17:46.952Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T01:20:40.199Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T01:21:50.071Z] INFO: Usuario juan@example.com creó el almacén:
+            ID=2
+[2025-05-27T01:42:46.545Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T02:04:11.391Z] INFO: Usuario juan@example.com actualizó el almacén con ID=2
+[2025-05-27T02:04:21.681Z] INFO: Usuario juan@example.com actualizó el almacén con ID=2
+[2025-05-27T02:11:31.149Z] ERROR: Error al actualizar almacén ID=2 por usuario juan@example.com: El nombre del almacén es obligatorio y debe ser un texto
+[2025-05-27T02:13:18.019Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T02:15:55.127Z] ERROR: Error al actualizar almacén ID=2 por usuario juan@example.com: El nombre del almacén es obligatorio y debe ser un texto
+[2025-05-27T02:34:28.709Z] ERROR: Fallo en el login para email juan@example.com: Contraseña incorrecta
+[2025-05-27T02:34:32.038Z] ERROR: Fallo en el login para email juan@example.com: Contraseña incorrecta
+[2025-05-27T02:34:36.145Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T02:34:46.646Z] INFO: Usuario juan@example.com Eliminó el almacén con ID=2
+[2025-05-27T02:45:48.319Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T02:46:33.939Z] INFO: Usuario juan@example.com actualizó el almacén con ID=2
+[2025-05-27T02:46:44.244Z] INFO: Usuario juan@example.com Eliminó el almacén con ID=2
+[2025-05-27T02:49:58.281Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T03:00:29.066Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T03:00:56.865Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T03:05:31.330Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T04:16:03.082Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T04:16:07.359Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T04:16:10.186Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T05:31:54.931Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T05:36:29.476Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T14:03:36.086Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T14:30:45.610Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T16:14:02.237Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T16:32:44.560Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T16:33:25.715Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T16:35:09.636Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T17:01:04.659Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T17:10:29.947Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T17:28:07.217Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T17:39:01.366Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T17:50:43.868Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T17:52:53.441Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T18:16:08.758Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T18:49:35.122Z] INFO: Usuario juan@example.com Eliminó el almacén con ID=2
+[2025-05-27T18:50:17.033Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T18:51:20.378Z] INFO: Usuario juan@example.com actualizó el almacén con ID=2
+[2025-05-27T18:52:37.621Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T19:19:02.493Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T19:28:07.006Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T19:56:01.271Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T20:00:14.474Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T20:07:53.044Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T20:24:29.617Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T20:26:50.418Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T20:54:40.255Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T21:52:20.931Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T21:54:14.648Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T21:55:26.020Z] INFO: Usuario juan@example.com actualizó el depósito con ID=1
+[2025-05-27T21:55:36.118Z] INFO: Usuario juan@example.com Eliminó el depósito con ID=1
+[2025-05-27T21:56:28.853Z] ERROR: Error al crear depósito por Usuario juan@example.com: El ID del Almacén es obligatorio y debe ser un número
+[2025-05-27T21:57:04.162Z] ERROR: Error al crear depósito por Usuario juan@example.com: El ID del Almacén es obligatorio y debe ser un número
+[2025-05-27T22:02:47.670Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T22:03:03.396Z] INFO: Usuario juan@example.com creó depósito:
+        ID=3
+[2025-05-27T22:04:05.639Z] INFO: Usuario juan@example.com Eliminó el depósito con ID=3
+[2025-05-27T22:26:04.474Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T23:19:10.835Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-27T23:19:57.136Z] INFO: Usuario juan@example.com actualizó el producto con ID=1
+[2025-05-27T23:20:04.962Z] INFO: Usuario juan@example.com Eliminó el producto con ID=1
+[2025-05-27T23:20:04.964Z] ERROR: Error al eliminar producto ID=1 por usuario juan@example.com: crearAlerta is not defined
+[2025-05-27T23:20:15.220Z] ERROR: Error al eliminar producto ID=1 por usuario juan@example.com: Producto no encontrado
+[2025-05-27T23:21:18.391Z] ERROR: Error al eliminar producto ID=1 por usuario juan@example.com: Producto no encontrado
+[2025-05-28T00:12:49.717Z] ERROR: Error al eliminar producto ID=1 por usuario juan@example.com: Producto no encontrado
+[2025-05-28T00:22:28.405Z] INFO: Usuario juan@example.com Eliminó el producto con ID=1
+[2025-05-28T00:22:28.407Z] ERROR: Error al eliminar producto ID=1 por usuario juan@example.com: crearAlerta is not defined
+[2025-05-28T00:27:27.676Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-05-28T00:28:09.092Z] INFO: Usuario juan@example.com Eliminó el producto con ID=2
+[2025-05-28T00:28:09.094Z] ERROR: Error al eliminar producto ID=2 por usuario juan@example.com: crearAlerta is not defined
+[2025-05-28T00:56:32.904Z] ERROR: Error al eliminar neumático ID=undefined por usuario juan@example.com: Neumático no encontrado
+[2025-06-01T01:49:37.012Z] ERROR: Fallo en el login: Contraseña incorrecta
+[2025-06-01T02:11:05.677Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-01T02:14:32.553Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-01T02:16:35.428Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-01T02:25:20.808Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-01T02:55:40.542Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-01T16:13:14.781Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-01T16:17:52.664Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-01T16:22:10.053Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-01T16:31:32.798Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-01T16:34:49.810Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-01T16:39:31.366Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-01T17:46:01.150Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-01T17:49:23.047Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-01T17:50:23.807Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-01T17:55:52.351Z] ERROR: Fallo en el login: Contraseña incorrecta
+[2025-06-01T17:56:08.099Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-01T18:16:13.972Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-01T18:35:51.412Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-01T18:49:32.365Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-01T18:50:52.521Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-01T20:20:27.991Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-01T20:58:44.048Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-01T21:43:34.751Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-01T22:12:33.631Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-01T23:15:59.470Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-01T23:32:32.614Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-01T23:33:19.042Z] INFO: Usuario admin@example.com creó el almacén:
+            ID=1
+[2025-06-01T23:34:10.383Z] INFO: Usuario admin@example.com actualizó el almacén con ID=1
+[2025-06-01T23:34:50.040Z] INFO: Usuario admin@example.com actualizó el almacén con ID=1
+[2025-06-01T23:34:55.596Z] INFO: Usuario admin@example.com Eliminó el almacén con ID=1
+[2025-06-02T00:20:17.834Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-02T01:18:20.037Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-02T01:30:01.107Z] ERROR: Error al crear depósito por Usuario admin@example.com: El ID del Almacén es obligatorio y debe ser un número
+[2025-06-02T01:33:28.348Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-02T02:01:54.814Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-02T02:02:53.304Z] ERROR: Error al crear depósito por Usuario admin@example.com: El ID del Almacén es obligatorio y debe ser un número
+[2025-06-02T02:17:49.375Z] INFO: Usuario admin@example.com creó depósito:
+        ID=2
+[2025-06-02T02:20:17.800Z] INFO: Usuario admin@example.com actualizó el depósito con ID=2
+[2025-06-02T02:20:26.233Z] INFO: Usuario admin@example.com Eliminó el depósito con ID=2
+[2025-06-02T04:08:27.521Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-02T04:09:23.724Z] ERROR: Error al actualizar categoría ID=1 por usuario admin@example.com: validarCategoria is not a function
+[2025-06-02T04:13:52.437Z] INFO: Usuario admin@example.com Eliminó la categoría con ID=1
+[2025-06-02T04:14:30.625Z] ERROR: Error al crear categoría por Usuario admin@example.com: validarCategoria is not a function
+[2025-06-02T04:29:49.672Z] INFO: Usuario admin@example.com creó la categoría:
+            ID=6
+[2025-06-02T04:31:06.577Z] INFO: Usuario admin@example.com Eliminó la categoría con ID=6
+[2025-06-02T04:31:26.438Z] ERROR: Error al actualizar categoría ID=1 por usuario admin@example.com: Validation error
+[2025-06-02T04:40:36.733Z] ERROR: Error al actualizar categoría ID=1 por usuario admin@example.com: Validation error
+[2025-06-02T04:45:34.757Z] ERROR: Error al actualizar categoría ID=1 por usuario admin@example.com: Validation error
+[2025-06-02T04:50:04.241Z] INFO: Usuario admin@example.com actualizó la categoría con ID=1
+[2025-06-02T22:15:13.870Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-02T22:16:03.561Z] INFO: Usuario admin@example.com actualizó la categoría con ID=1
+[2025-06-02T23:13:39.907Z] INFO: Usuario admin@example.com creó producto:
+        ID=1
+[2025-06-02T23:13:39.943Z] INFO: Usuario admin@example.com creó aceite:
+        ID=1
+[2025-06-02T23:15:23.417Z] INFO: Usuario admin@example.com creó producto:
+        ID=2
+[2025-06-02T23:15:23.435Z] INFO: Usuario admin@example.com creó aceite:
+        ID=2
+[2025-06-02T23:21:43.667Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-02T23:35:07.399Z] ERROR: Error al actualizar aceite ID=undefined por usuario admin@example.com: Aceite no encontrado
+[2025-06-02T23:48:12.038Z] ERROR: Error al actualizar aceite ID=2 por usuario admin@example.com: La viscosidad del aceite es obligatoria y debe ser un texto.
+[2025-06-02T23:49:05.096Z] INFO: Usuario admin@example.com actualizó el aceite con ID=2
+[2025-06-02T23:52:44.334Z] ERROR: Error al actualizar aceite ID=undefined por usuario admin@example.com: Aceite no encontrado
+[2025-06-03T00:07:01.165Z] ERROR: Error al actualizar aceite ID=undefined por usuario admin@example.com: Aceite no encontrado
+[2025-06-03T00:14:58.195Z] ERROR: Error al actualizar aceite ID=undefined por usuario admin@example.com: Unknown column 'NaN' in 'where clause'
+[2025-06-03T00:25:53.304Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-03T00:26:11.770Z] INFO: Usuario admin@example.com actualizó el aceite con ID=2
+[2025-06-03T00:26:20.933Z] ERROR: Error al eliminar aceite ID=undefined por usuario admin@example.com: Aceite no encontrado
+[2025-06-03T00:41:27.526Z] ERROR: Error al eliminar aceite ID=undefined por usuario admin@example.com: Aceite no encontrado
+[2025-06-03T00:54:19.999Z] INFO: Usuario admin@example.com actualizó el aceite con ID=2
+[2025-06-03T00:54:55.955Z] ERROR: Error al eliminar producto ID=undefined por usuario admin@example.com: Producto no encontrado
+[2025-06-03T01:00:50.220Z] INFO: Usuario admin@example.com creó producto:
+        ID=3
+[2025-06-03T01:00:50.237Z] INFO: Usuario admin@example.com creó aceite:
+        ID=3
+[2025-06-03T01:01:28.571Z] INFO: Usuario admin@example.com Eliminó el aceite con ID=3
+[2025-06-03T01:03:14.814Z] ERROR: Error al eliminar producto ID=undefined por usuario admin@example.com: Producto no encontrado
+[2025-06-03T01:11:02.418Z] ERROR: Error al eliminar producto ID=undefined por usuario admin@example.com: Producto no encontrado
+[2025-06-03T01:14:46.043Z] ERROR: Error al eliminar aceite ID=undefined por usuario admin@example.com: Aceite no encontrado
+[2025-06-03T01:20:38.427Z] INFO: Usuario admin@example.com Eliminó el producto con ID=3
+[2025-06-03T01:20:38.428Z] ERROR: Error al eliminar producto ID=3 por usuario admin@example.com: crearAlerta is not a function
+[2025-06-03T01:21:06.138Z] ERROR: Error al eliminar producto ID=3 por usuario admin@example.com: Producto no encontrado
+[2025-06-03T01:49:27.038Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-03T01:50:40.654Z] INFO: Usuario admin@example.com Eliminó el aceite con ID=3
+[2025-06-03T02:04:15.869Z] INFO: Usuario admin@example.com actualizó el aceite con ID=3
+[2025-06-04T00:16:16.680Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-04T00:34:04.142Z] INFO: Usuario admin@example.com creó producto:
+        ID=4
+[2025-06-04T00:34:04.171Z] INFO: Usuario admin@example.com creó batería:
+        ID=4
+[2025-06-04T00:34:31.838Z] INFO: Usuario admin@example.com actualizó el batería con ID=4
+[2025-06-04T00:35:09.542Z] INFO: Usuario admin@example.com Eliminó la batería con ID=4
+[2025-06-04T00:41:59.225Z] INFO: Usuario admin@example.com creó producto:
+        ID=5
+[2025-06-04T00:41:59.260Z] INFO: Usuario admin@example.com creó batería:
+        ID=5
+[2025-06-04T00:42:15.421Z] INFO: Usuario admin@example.com Eliminó la batería con ID=4
+[2025-06-04T00:44:44.302Z] INFO: Usuario admin@example.com creó producto:
+        ID=6
+[2025-06-04T00:44:44.334Z] INFO: Usuario admin@example.com creó aceite:
+        ID=6
+[2025-06-04T00:44:53.220Z] INFO: Usuario admin@example.com Eliminó el aceite con ID=3
+[2025-06-04T01:56:50.286Z] INFO: Usuario admin@example.com creó producto:
+        ID=7
+[2025-06-04T01:56:50.321Z] ERROR: Error al crear llanta por Usuario admin@example.com: Los orificios de la llanta son obligatorios y deben ser un número.
+[2025-06-04T02:13:44.654Z] INFO: Usuario admin@example.com creó producto:
+        ID=8
+[2025-06-04T02:13:44.677Z] INFO: Usuario admin@example.com creó llanta:
+        ID=8
+[2025-06-04T02:20:15.513Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-04T02:20:33.914Z] INFO: Usuario admin@example.com Eliminó la llanta con ID=8
+[2025-06-05T01:23:51.950Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-05T02:22:53.609Z] INFO: Usuario admin@example.com creó producto:
+        ID=9
+[2025-06-05T02:22:53.638Z] ERROR: Error al crear neumático por Usuario admin@example.com: validarNeumatico is not a function
+[2025-06-05T02:29:50.194Z] INFO: Usuario admin@example.com creó producto:
+        ID=10
+[2025-06-05T02:29:50.223Z] ERROR: Error al crear neumático por Usuario admin@example.com: validarNeumatico is not a function
+[2025-06-05T02:41:32.547Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-05T02:43:27.002Z] ERROR: Error al crear neumático por Usuario admin@example.com: El campo id_producto es obligatorio
+[2025-06-05T03:01:31.755Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-05T03:02:24.288Z] ERROR: Error al crear aceite por Usuario admin@example.com: Ya existe un aceite con ese id_producto
+[2025-06-05T03:07:05.233Z] INFO: Usuario admin@example.com creó producto:
+        ID=11
+[2025-06-05T03:07:05.268Z] INFO: Usuario admin@example.com creó llanta:
+        ID=11
+[2025-06-05T03:39:36.028Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-05T03:40:32.214Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-05T03:41:41.505Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-05T03:42:16.450Z] INFO: Usuario admin@example.com creó producto:
+        ID=12
+[2025-06-05T03:42:16.483Z] INFO: Usuario admin@example.com creó neumático:
+        ID=12
+[2025-06-05T03:43:04.734Z] INFO: Usuario admin@example.com actualizó el neumático con ID=12
+[2025-06-05T03:43:11.640Z] INFO: Usuario admin@example.com Eliminó el neumático con ID=12
+[2025-06-07T14:01:29.166Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-07T15:20:57.813Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-07T15:27:08.131Z] INFO: Usuario admin@example.com creó producto:
+        ID=13
+[2025-06-07T15:27:08.146Z] ERROR: Error al crear vehículo por Usuario admin@example.com: validarVehiculo is not a function
+[2025-06-07T15:27:28.235Z] INFO: Usuario admin@example.com creó producto:
+        ID=14
+[2025-06-07T15:27:28.244Z] ERROR: Error al crear vehículo por Usuario admin@example.com: validarVehiculo is not a function
+[2025-06-07T15:44:01.288Z] INFO: Usuario admin@example.com creó producto:
+        ID=15
+[2025-06-07T15:44:01.308Z] ERROR: Error al crear vehículo por Usuario admin@example.com: validarVehiculo is not a function
+[2025-06-07T15:48:28.408Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-07T15:49:11.144Z] INFO: Usuario admin@example.com creó producto:
+        ID=16
+[2025-06-07T15:49:11.166Z] ERROR: Error al crear vehículo por Usuario admin@example.com: validarVehiculo is not a function
+[2025-06-07T15:51:34.933Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-07T16:21:35.959Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-07T16:25:16.745Z] ERROR: Error al crear producto por Usuario admin@example.com: La categoría es obligatoria y debe ser un número.
+[2025-06-07T16:25:33.264Z] ERROR: Error al crear producto por Usuario admin@example.com: La categoría es obligatoria y debe ser un número.
+[2025-06-07T16:27:09.863Z] ERROR: Error al crear producto por Usuario admin@example.com: La categoría es obligatoria y debe ser un número.
+[2025-06-07T16:27:30.312Z] INFO: Usuario admin@example.com creó producto:
+        ID=17
+[2025-06-07T16:29:29.599Z] ERROR: Fallo en el login: Contraseña incorrecta
+[2025-06-07T16:29:38.088Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-07T16:30:43.762Z] INFO: Usuario admin@example.com creó producto:
+        ID=18
+[2025-06-07T16:30:43.775Z] ERROR: Error al crear vehículo por Usuario admin@example.com: validarVehiculo is not a function
+[2025-06-07T16:34:15.662Z] ERROR: Error al crear vehículo por Usuario admin@example.com: validarVehiculo is not a function
+[2025-06-07T16:39:59.598Z] ERROR: Error al crear vehículo por Usuario admin@example.com: El año del vehículo es obligatorio y debe ser un número.
+[2025-06-07T16:43:06.316Z] ERROR: Error al crear vehículo por Usuario admin@example.com: El año del vehículo es obligatorio y debe ser un número.
+[2025-06-07T16:43:30.311Z] INFO: Usuario admin@example.com creó vehículo:
+        ID=18
+[2025-06-07T16:44:55.459Z] INFO: Usuario admin@example.com creó producto:
+        ID=19
+[2025-06-07T16:44:55.474Z] INFO: Usuario admin@example.com creó vehículo:
+        ID=19
+[2025-06-07T16:46:18.015Z] INFO: Usuario admin@example.com creó producto:
+        ID=20
+[2025-06-07T16:46:18.064Z] INFO: Usuario admin@example.com creó vehículo:
+        ID=20
+[2025-06-07T16:46:30.648Z] INFO: Usuario admin@example.com Eliminó el vehículo con ID=20
+[2025-06-07T16:46:36.532Z] INFO: Usuario admin@example.com Eliminó el vehículo con ID=19
+[2025-06-07T16:46:40.441Z] INFO: Usuario admin@example.com Eliminó el vehículo con ID=18
+[2025-06-07T18:33:26.068Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-07T18:33:52.335Z] INFO: Usuario admin@example.com actualizó el vehículo con ID=17
+[2025-06-08T02:20:20.245Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-08T02:21:08.132Z] INFO: Usuario admin@example.com creó un stock:
+            ID=1
+[2025-06-08T02:26:56.305Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-08T02:50:16.663Z] INFO: Usuario admin@example.com eliminó el stock con ID 1
+[2025-06-08T02:54:54.446Z] INFO: Usuario admin@example.com actualizó el stock con ID 1
+[2025-06-08T03:01:42.291Z] INFO: Usuario admin@example.com actualizó el stock con ID 1
+[2025-06-08T03:12:18.829Z] INFO: Usuario admin@example.com creó un stock:
+            ID=2
+[2025-06-08T04:22:15.562Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-08T15:10:46.769Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-08T16:59:54.336Z] INFO: Usuario admin@example.com creó producto:
+        ID=21
+[2025-06-08T16:59:54.378Z] INFO: Usuario admin@example.com creó neumático:
+        ID=21
+[2025-06-08T17:00:14.492Z] ERROR: Error al crear stock por Usuario admin@example.com: El ID del depósito es obligatorio y debe ser un número.
+[2025-06-08T18:29:13.287Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-08T18:30:38.118Z] INFO: Usuario admin@example.com creó producto:
+        ID=22
+[2025-06-08T18:30:38.148Z] INFO: Usuario admin@example.com creó neumático:
+        ID=22
+[2025-06-08T18:31:31.393Z] ERROR: Error al crear stock por Usuario admin@example.com: El ID del depósito es obligatorio y debe ser un número.
+[2025-06-08T18:54:47.101Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-08T18:56:33.008Z] INFO: Usuario admin@example.com creó producto:
+        ID=23
+[2025-06-08T18:56:33.038Z] INFO: Usuario admin@example.com creó neumático:
+        ID=23
+[2025-06-08T18:56:44.226Z] ERROR: Error al crear stock por Usuario admin@example.com: El ID del depósito es obligatorio y debe ser un número.
+[2025-06-08T19:05:03.220Z] ERROR: Error al crear stock por Usuario admin@example.com: El ID del depósito es obligatorio y debe ser un número.
+[2025-06-08T19:32:00.685Z] INFO: Usuario admin@example.com creó producto:
+        ID=24
+[2025-06-08T19:32:00.710Z] INFO: Usuario admin@example.com creó neumático:
+        ID=24
+[2025-06-08T19:32:08.101Z] INFO: Usuario admin@example.com creó un stock:
+            ID=3
+[2025-06-08T19:34:36.531Z] INFO: Usuario admin@example.com creó producto:
+        ID=25
+[2025-06-08T19:34:36.560Z] INFO: Usuario admin@example.com creó aceite:
+        ID=25
+[2025-06-08T19:35:25.906Z] INFO: Usuario admin@example.com creó producto:
+        ID=26
+[2025-06-08T19:35:25.935Z] INFO: Usuario admin@example.com creó neumático:
+        ID=26
+[2025-06-08T19:35:34.112Z] INFO: Usuario admin@example.com creó un stock:
+            ID=4
+[2025-06-08T19:54:12.386Z] INFO: Usuario admin@example.com creó producto:
+        ID=27
+[2025-06-08T19:54:12.413Z] INFO: Usuario admin@example.com creó neumático:
+        ID=27
+[2025-06-08T19:54:19.242Z] INFO: Usuario admin@example.com creó un stock:
+            ID=5
+[2025-06-08T20:00:26.512Z] INFO: Usuario admin@example.com actualizó el neumático con ID=12
+[2025-06-08T21:44:29.004Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-08T21:46:05.345Z] INFO: Usuario admin@example.com creó un stock:
+            ID=6
+[2025-06-08T21:50:47.685Z] INFO: Usuario admin@example.com creó producto:
+        ID=28
+[2025-06-08T21:50:47.712Z] INFO: Usuario admin@example.com creó neumático:
+        ID=28
+[2025-06-08T21:51:20.222Z] INFO: Usuario admin@example.com creó un stock:
+            ID=7
+[2025-06-08T21:53:46.640Z] INFO: Usuario admin@example.com creó un stock:
+            ID=8
+[2025-06-08T21:59:20.652Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-08T23:11:10.722Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-08T23:15:49.797Z] INFO: Usuario admin@example.com creó un stock:
+            ID=9
+[2025-06-08T23:20:25.457Z] INFO: Usuario admin@example.com creó producto:
+        ID=29
+[2025-06-08T23:20:25.491Z] INFO: Usuario admin@example.com creó neumático:
+        ID=29
+[2025-06-08T23:20:47.353Z] INFO: Usuario admin@example.com creó un stock:
+            ID=10
+[2025-06-09T00:05:10.787Z] INFO: Usuario con email undefined inició sesión correctamente
+[2025-06-09T00:20:33.204Z] INFO: Usuario admin@example.com eliminó el stock con ID 5
+[2025-06-09T00:20:49.780Z] INFO: Usuario admin@example.com eliminó el stock con ID 4
+[2025-06-09T00:21:47.035Z] INFO: Usuario admin@example.com Eliminó el neumático con ID=29
+[2025-06-09T00:22:07.528Z] INFO: Usuario admin@example.com Eliminó el neumático con ID=28
+[2025-06-09T00:22:14.483Z] INFO: Usuario admin@example.com Eliminó el neumático con ID=27
+[2025-06-09T00:22:18.019Z] INFO: Usuario admin@example.com Eliminó el neumático con ID=26
+[2025-06-09T00:22:21.965Z] INFO: Usuario admin@example.com Eliminó el neumático con ID=24
+[2025-06-09T00:22:27.981Z] INFO: Usuario admin@example.com Eliminó el neumático con ID=23
+[2025-06-09T00:22:31.964Z] INFO: Usuario admin@example.com Eliminó el neumático con ID=22
+[2025-06-09T00:22:38.455Z] INFO: Usuario admin@example.com Eliminó el neumático con ID=21
